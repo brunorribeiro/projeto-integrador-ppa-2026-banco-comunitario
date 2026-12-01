@@ -2,14 +2,15 @@
 
 Projeto Integrador da disciplina de Princípios e Padrões de Arquitetura.
 
-API de um banco comunitário: um serviço financeiro solidário voltado para comunidades de baixa renda, com abertura de conta, depósitos, crédito para empreendimentos solidários e prestação de contas para a comunidade.
+API de um banco comunitário: um serviço financeiro solidário voltado para comunidades de baixa renda. Nesta versão a API permite consultar contas, fazer depósitos e solicitar crédito para empreendimentos solidários.
 
 ## Tecnologias
 
-- Node.js 20 ou superior
+- Node.js 22.13 ou superior (usa o SQLite embutido no Node, `node:sqlite`)
 - TypeScript
 - Express 5
 - tsx (execução em desenvolvimento)
+- SQLite via `node:sqlite` (não precisa instalar banco de dados)
 - node:test (testes automatizados, nativo do Node)
 
 ## Como instalar
@@ -35,9 +36,11 @@ npm start
 
 A API sobe em `http://localhost:3000`. Para usar outra porta, defina a variável `PORT`.
 
+Na primeira execução o banco SQLite é criado automaticamente em `data/banco-comunitario.db`, já com três contas de exemplo. Para voltar ao estado inicial, basta apagar a pasta `data/`. O caminho do arquivo pode ser alterado com a variável `DATABASE_PATH`.
+
 ## Cliente web
 
-Com a API rodando, abra `http://localhost:3000` no navegador. É uma página simples (HTML + JavaScript, sem framework) que consome a API: lista as contas e permite fazer depósitos.
+Com a API rodando, abra `http://localhost:3000` no navegador. É uma página simples (HTML + JavaScript, sem framework) que consome a API: lista as contas, permite fazer depósitos e solicitar crédito solidário.
 
 ## Como testar
 
@@ -89,6 +92,8 @@ npm run typecheck
 | GET    | `/accounts`               | Lista as contas                    |
 | GET    | `/accounts/:id`           | Consulta uma conta                 |
 | POST   | `/accounts/:id/deposits`  | Registra um depósito na conta      |
+| POST   | `/credit/solidarity`      | Solicita crédito solidário         |
+| GET    | `/credit/solidarity`      | Lista as solicitações de crédito   |
 
 Valores monetários são enviados e retornados em reais (`50.25`), mas guardados internamente em centavos para evitar erros de arredondamento.
 
@@ -100,19 +105,30 @@ Erros seguem o formato `{ "error": "mensagem" }`:
 
 ## Organização do código
 
-O código é organizado por módulo de negócio e, dentro de cada módulo, em camadas:
+O código é organizado por módulo de negócio (monólito modular). O módulo de contas usa camadas; o módulo de crédito usa Arquitetura Hexagonal (veja [docs/arquitetura-hexagonal.md](docs/arquitetura-hexagonal.md)).
 
 ```
 src/
   app.ts                  monta a aplicação e liga as dependências
-  server.ts               sobe o servidor HTTP
-  accounts/
-    account-controller.ts     apresentação: rotas HTTP, entrada e saída em JSON
-    account-service.ts        aplicação: coordena os casos de uso
-    account.ts                domínio: entidade Conta e suas regras
-    account-repository.ts     contrato de acesso a dados
-    in-memory-account-repository.ts   infraestrutura: dados em memória
-  shared/                 erros, tratamento de erros e conversão de valores
+  server.ts               abre o banco e sobe o servidor HTTP
+  accounts/               módulo de contas (camadas)
+    account-controller.ts       apresentação: rotas HTTP
+    account-service.ts          aplicação
+    account.ts                  domínio: entidade Conta e suas regras
+    account-repository.ts       contrato de acesso a dados
+    sqlite-account-repository.ts      implementação com SQLite
+    in-memory-account-repository.ts   implementação em memória (testes)
+  credit/                 módulo de crédito (hexagonal)
+    domain/                     CreditRequest, SolidarityEnterprise
+    application/                casos de uso
+      ports/in/                 portas de entrada
+      ports/out/                portas de saída
+    adapters/
+      in/http/                  SolidarityCreditController
+      out/persistence/          CreditRequestRepositoryImpl (SQLite)
+      out/accounts/             AccountLookupAdapter
+  shared/                 banco de dados, erros e conversão de valores
 public/                   cliente web
 test/                     testes automatizados
+docs/                     documentação de arquitetura
 ```

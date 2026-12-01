@@ -24,3 +24,40 @@ Content-Type: application/json
 {
   "amount": -10
 }
+
+### Solicitar crédito solidário
+POST {{baseUrl}}/credit/solidarity
+Content-Type: application/json
+
+{
+  "accountId": "1",
+  "enterprise": {
+    "name": "Cooperativa de Costura Mãos Unidas",
+    "document": "12.345.678/0001-90",
+    "activity": "Costura",
+    "membersCount": 4
+  },
+  "amount": 3000,
+  "installments": 12,
+  "purpose": "Compra de duas máquinas de costura industriais"
+}
+
+### Crédito acima do limite por integrante (2 x R$ 5.000,00)
+POST {{baseUrl}}/credit/solidarity
+Content-Type: application/json
+
+{
+  "accountId": "2",
+  "enterprise": {
+    "name": "Padaria Comunitária Pão de Todos",
+    "document": "22.333.444/0001-55",
+    "activity": "Alimentação",
+    "membersCount": 2
+  },
+  "amount": 15000,
+  "installments": 18,
+  "purpose": "Forno industrial e reforma da cozinha"
+}
+
+### Listar solicitações de crédito
+GET {{baseUrl}}/credit/solidarity
