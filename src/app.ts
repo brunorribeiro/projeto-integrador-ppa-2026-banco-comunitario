@@ -1,24 +1,26 @@
 import express from "express";
+import { AccountController } from "./accounts/account-controller.js";
+import { AccountService } from "./accounts/account-service.js";
+import { InMemoryAccountRepository } from "./accounts/in-memory-account-repository.js";
+import { seedAccounts } from "./accounts/seed.js";
+import { errorHandler } from "./shared/error-handler.js";
 
-export const app = express();
+export function createApp() {
+  const accountRepository = new InMemoryAccountRepository(seedAccounts);
+  const accountService = new AccountService(accountRepository);
+  const accountController = new AccountController(accountService);
 
-app.use(express.json());
+  const app = express();
+  app.use(express.json());
+  app.use(express.static("public"));
 
-// Dados fixos apenas para a primeira entrega. Serão substituídos por um repositório.
-const accounts = [
-  { id: "1", holderName: "Maria da Silva", document: "123.456.789-00", balance: 350.0 },
-  { id: "2", holderName: "João Pereira", document: "987.654.321-00", balance: 1200.5 },
-  { id: "3", holderName: "Ana Souza", document: "456.789.123-00", balance: 0 },
-];
+  app.get("/health", (_request, response) => {
+    response.json({ status: "ok" });
+  });
 
-app.get("/", (_request, response) => {
-  response.json({ message: "Banco Comunitário API" });
-});
+  app.use("/accounts", accountController.routes());
 
-app.get("/health", (_request, response) => {
-  response.json({ status: "ok" });
-});
+  app.use(errorHandler);
 
-app.get("/accounts", (_request, response) => {
-  response.json(accounts);
-});
+  return app;
+}

@@ -1,0 +1,26 @@
+@baseUrl = http://localhost:3000
+
+### Health check
+GET {{baseUrl}}/health
+
+### Listar contas
+GET {{baseUrl}}/accounts
+
+### Consultar uma conta
+GET {{baseUrl}}/accounts/1
+
+### Depósito
+POST {{baseUrl}}/accounts/1/deposits
+Content-Type: application/json
+
+{
+  "amount": 150.75
+}
+
+### Depósito inválido (valor negativo)
+POST {{baseUrl}}/accounts/1/deposits
+Content-Type: application/json
+
+{
+  "amount": -10
+}
