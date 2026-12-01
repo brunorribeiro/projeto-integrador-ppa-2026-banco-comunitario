@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 640" font-family="Segoe UI, Arial, sans-serif" font-size="11">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#555"/></marker></defs>
+<style>.lbl{fill:#333;font-size:10px;paint-order:stroke;stroke:#fff;stroke-width:4px;stroke-linejoin:round}.ln{stroke:#666;stroke-width:1.2;fill:none;marker-end:url(#a)}.fut{stroke-dasharray:5 4}</style>
+<rect width="1000" height="640" fill="#ffffff"/>
+<text x="20" y="26" font-size="15" font-weight="700" fill="#0b3d5c">C4 · Nível 1 — Diagrama de Contexto do Banco Comunitário</text>
+<circle cx="140.0" cy="68" r="16" fill="#08427b"/>
+<rect x="40" y="80" width="200" height="80" rx="14" fill="#08427b"/>
+<text x="140.0" y="110.25" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff">Cliente</text>
+<text x="140.0" y="123.75" text-anchor="middle" font-size="9.5" font-weight="400" fill="#ffffff">[Pessoa]</text>
+<text x="140.0" y="138.25" text-anchor="middle" font-size="10" font-weight="400" fill="#ffffff">Correntista da comunidade</text>
+<circle cx="380.0" cy="68" r="16" fill="#08427b"/>
+<rect x="280" y="80" width="200" height="80" rx="14" fill="#08427b"/>
+<text x="380.0" y="103.25" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff">Empreendedor solidário</text>
+<text x="380.0" y="116.75" text-anchor="middle" font-size="9.5" font-weight="400" fill="#ffffff">[Pessoa]</text>
+<text x="380.0" y="131.25" text-anchor="middle" font-size="10" font-weight="400" fill="#ffffff">Responsável por cooperativa</text>
+<text x="380.0" y="145.25" text-anchor="middle" font-size="10" font-weight="400" fill="#ffffff">ou grupo produtivo</text>
+<circle cx="620.0" cy="68" r="16" fill="#08427b"/>
+<rect x="520" y="80" width="200" height="80" rx="14" fill="#08427b"/>
+<text x="620.0" y="110.25" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff">Agente de crédito</text>
+<text x="620.0" y="123.75" text-anchor="middle" font-size="9.5" font-weight="400" fill="#ffffff">[Pessoa]</text>
+<text x="620.0" y="138.25" text-anchor="middle" font-size="10" font-weight="400" fill="#ffffff">Funcionário do banco</text>
+<circle cx="860.0" cy="68" r="16" fill="#08427b"/>
+<rect x="760" y="80" width="200" height="80" rx="14" fill="#08427b"/>
+<text x="860.0" y="110.25" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff">Membro da comunidade</text>
+<text x="860.0" y="123.75" text-anchor="middle" font-size="9.5" font-weight="400" fill="#ffffff">[Pessoa]</text>
+<text x="860.0" y="138.25" text-anchor="middle" font-size="10" font-weight="400" fill="#ffffff">Morador, correntista ou não</text>
+<rect x="330" y="280" width="340" height="120" rx="8" fill="#1168bd" stroke="#1168bd" stroke-width="1.4"/>
+<text x="500.0" y="323.25" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff">Banco Comunitário</text>
+<text x="500.0" y="336.75" text-anchor="middle" font-size="9.5" font-weight="400" fill="#ffffff">[Sistema de software]</text>
+<text x="500.0" y="351.25" text-anchor="middle" font-size="10" font-weight="400" fill="#ffffff">Contas, depósitos, crédito solidário,</text>
+<text x="500.0" y="365.25" text-anchor="middle" font-size="10" font-weight="400" fill="#ffffff">pagamentos e prestação de contas</text>
+<rect x="30" y="500" width="210" height="90" rx="8" fill="#8a8a8a" stroke="#8a8a8a" stroke-width="1.4"/>
+<text x="135.0" y="535.25" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff">Concessionárias</text>
+<text x="135.0" y="548.75" text-anchor="middle" font-size="9.5" font-weight="400" fill="#ffffff">[Sistema externo]</text>
+<text x="135.0" y="563.25" text-anchor="middle" font-size="10" font-weight="400" fill="#ffffff">Água, luz e telefone</text>
+<rect x="270" y="500" width="210" height="90" rx="8" fill="#8a8a8a" stroke="#8a8a8a" stroke-width="1.4"/>
+<text x="375.0" y="535.25" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff">Governo (INSS e programas sociais)</text>
+<text x="375.0" y="548.75" text-anchor="middle" font-size="9.5" font-weight="400" fill="#ffffff">[Sistema externo]</text>
+<text x="375.0" y="563.25" text-anchor="middle" font-size="10" font-weight="400" fill="#ffffff">Paga benefícios</text>
+<rect x="520" y="500" width="210" height="90" rx="8" fill="#8a8a8a" stroke="#8a8a8a" stroke-width="1.4"/>
+<text x="625.0" y="535.25" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff">Serviço de notificações</text>
+<text x="625.0" y="548.75" text-anchor="middle" font-size="9.5" font-weight="400" fill="#ffffff">[Sistema externo]</text>
+<text x="625.0" y="563.25" text-anchor="middle" font-size="10" font-weight="400" fill="#ffffff">E-mail e SMS</text>
+<rect x="760" y="500" width="210" height="90" rx="8" fill="#8a8a8a" stroke="#8a8a8a" stroke-width="1.4"/>
+<text x="865.0" y="535.25" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff">Instituição financeira parceira</text>
+<text x="865.0" y="548.75" text-anchor="middle" font-size="9.5" font-weight="400" fill="#ffffff">[Sistema externo]</text>
+<text x="865.0" y="563.25" text-anchor="middle" font-size="10" font-weight="400" fill="#ffffff">Guarda os recursos do banco</text>
+<line class="ln" x1="140" y1="160" x2="390" y2="278"/>
+<text class="lbl" x="250" y="205" text-anchor="middle">Consulta saldo, deposita</text>
+<text class="lbl" x="250" y="217" text-anchor="middle">e paga contas</text>
+<line class="ln" x1="380" y1="160" x2="460" y2="278"/>
+<text class="lbl" x="415" y="222" text-anchor="middle">Solicita crédito</text>
+<text class="lbl" x="415" y="234" text-anchor="middle">solidário</text>
+<line class="ln" x1="620" y1="160" x2="540" y2="278"/>
+<text class="lbl" x="590" y="222" text-anchor="middle">Analisa solicitações</text>
+<text class="lbl" x="590" y="234" text-anchor="middle">e atende clientes</text>
+<line class="ln" x1="860" y1="160" x2="610" y2="278"/>
+<text class="lbl" x="760" y="205" text-anchor="middle">Consulta a prestação</text>
+<text class="lbl" x="760" y="217" text-anchor="middle">de contas diária e semanal</text>
+<line class="ln" x1="390" y1="400" x2="135" y2="498"/>
+<text class="lbl" x="245" y="440" text-anchor="middle">Repassa pagamentos</text>
+<text class="lbl" x="245" y="452" text-anchor="middle">de contas</text>
+<line class="ln" x1="375" y1="498" x2="460" y2="402"/>
+<text class="lbl" x="420" y="460" text-anchor="middle">Credita aposentadorias</text>
+<text class="lbl" x="420" y="472" text-anchor="middle">e benefícios</text>
+<line class="ln" x1="540" y1="400" x2="625" y2="498"/>
+<text class="lbl" x="585" y="460" text-anchor="middle">Envia avisos de</text>
+<text class="lbl" x="585" y="472" text-anchor="middle">movimentação e crédito</text>
+<line class="ln" x1="610" y1="400" x2="865" y2="498"/>
+<text class="lbl" x="760" y="440" text-anchor="middle">Deposita e resgata</text>
+<text class="lbl" x="760" y="452" text-anchor="middle">recursos do fundo</text>
+<rect x="20" y="615" width="14" height="12" fill="#08427b"/>
+<text x="40" y="625" font-size="10" fill="#333">Pessoa</text>
+<rect x="83.6" y="615" width="14" height="12" fill="#1168bd"/>
+<text x="103.6" y="625" font-size="10" fill="#333">Sistema em desenvolvimento</text>
+<rect x="259.2" y="615" width="14" height="12" fill="#8a8a8a"/>
+<text x="279.2" y="625" font-size="10" fill="#333">Sistema externo</text>
+</svg>

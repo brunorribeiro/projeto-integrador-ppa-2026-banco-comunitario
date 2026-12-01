@@ -4,6 +4,11 @@ Projeto Integrador da disciplina de Princípios e Padrões de Arquitetura.
 
 API de um banco comunitário: um serviço financeiro solidário voltado para comunidades de baixa renda. Nesta versão a API permite consultar contas, fazer depósitos e solicitar crédito para empreendimentos solidários.
 
+## Documentação
+
+- [Arquitetura: visão, diagramas C4 e ADRs](docs/arquitetura.md)
+- [Crédito solidário em Arquitetura Hexagonal](docs/arquitetura-hexagonal.md)
+
 ## Tecnologias
 
 - Node.js 22.13 ou superior (usa o SQLite embutido no Node, `node:sqlite`)
