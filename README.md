@@ -8,6 +8,7 @@ API de um banco comunitário: um serviço financeiro solidário voltado para com
 
 - [Arquitetura: visão, diagramas C4 e ADRs](docs/arquitetura.md)
 - [Crédito solidário em Arquitetura Hexagonal](docs/arquitetura-hexagonal.md)
+- [Possíveis evoluções da arquitetura](docs/evolucao-da-arquitetura.md)
 
 ## Tecnologias
 

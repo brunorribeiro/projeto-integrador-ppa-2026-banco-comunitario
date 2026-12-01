@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 660" font-family="Segoe UI, Arial, sans-serif" font-size="11">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#555"/></marker></defs>
+<style>.lbl{fill:#333;font-size:10px;paint-order:stroke;stroke:#fff;stroke-width:4px;stroke-linejoin:round}.ln{stroke:#666;stroke-width:1.2;fill:none;marker-end:url(#a)}.fut{stroke-dasharray:5 4}</style>
+<rect width="1000" height="660" fill="#ffffff"/>
+<text x="20" y="26" font-size="15" font-weight="700" fill="#0b3d5c">Arquitetura evoluída — visão de contêineres com as tecnologias propostas</text>
+<rect x="40" y="50" width="200" height="75" rx="8" fill="#438dd5" stroke="#438dd5" stroke-width="1.4"/>
+<text x="140.0" y="84.75" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff">Cliente web</text>
+<text x="140.0" y="98.25" text-anchor="middle" font-size="9.5" font-weight="400" fill="#ffffff">[HTML/JS]</text>
+<rect x="270" y="50" width="200" height="75" rx="8" fill="#ffffff" stroke="#64748b" stroke-width="1.4" stroke-dasharray="5 4"/>
+<text x="370.0" y="84.75" text-anchor="middle" font-size="12" font-weight="700" fill="#475569">App mobile</text>
+<text x="370.0" y="98.25" text-anchor="middle" font-size="9.5" font-weight="400" fill="#475569">[a definir]</text>
+<rect x="500" y="50" width="200" height="75" rx="8" fill="#ffffff" stroke="#64748b" stroke-width="1.4" stroke-dasharray="5 4"/>
+<text x="600.0" y="84.75" text-anchor="middle" font-size="12" font-weight="700" fill="#475569">Portal de transparência</text>
+<text x="600.0" y="98.25" text-anchor="middle" font-size="9.5" font-weight="400" fill="#475569">[página web]</text>
+<rect x="250" y="185" width="420" height="75" rx="8" fill="#fde7d1" stroke="#fde7d1" stroke-width="1.4"/>
+<text x="460.0" y="212.75" text-anchor="middle" font-size="12" font-weight="700" fill="#7c2d12">Proxy reverso / API gateway</text>
+<text x="460.0" y="226.25" text-anchor="middle" font-size="9.5" font-weight="400" fill="#7c2d12">[Nginx]</text>
+<text x="460.0" y="240.75" text-anchor="middle" font-size="10" font-weight="400" fill="#7c2d12">Termina o HTTPS (TLS) e aplica rate limiting por IP</text>
+<rect x="770" y="45" width="200" height="90" rx="8" fill="#fde7d1" stroke="#fde7d1" stroke-width="1.4"/>
+<text x="870.0" y="73.25" text-anchor="middle" font-size="12" font-weight="700" fill="#7c2d12">Keycloak</text>
+<text x="870.0" y="86.75" text-anchor="middle" font-size="9.5" font-weight="400" fill="#7c2d12">[Provedor OpenID Connect]</text>
+<text x="870.0" y="101.25" text-anchor="middle" font-size="10" font-weight="400" fill="#7c2d12">Login, perfis e emissão</text>
+<text x="870.0" y="115.25" text-anchor="middle" font-size="10" font-weight="400" fill="#7c2d12">de tokens JWT</text>
+<rect x="250" y="330" width="420" height="110" rx="8" fill="#438dd5" stroke="#438dd5" stroke-width="1.4"/>
+<text x="460.0" y="361.25" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff">API Banco Comunitário</text>
+<text x="460.0" y="374.75" text-anchor="middle" font-size="9.5" font-weight="400" fill="#ffffff">[Node.js, TypeScript, Express]</text>
+<text x="460.0" y="389.25" text-anchor="middle" font-size="10" font-weight="400" fill="#ffffff">Módulos: Contas, Crédito, Pagamentos, Relatórios</text>
+<text x="460.0" y="403.25" text-anchor="middle" font-size="10" font-weight="400" fill="#ffffff">Middleware valida JWT e perfis; rate limiting por usuário</text>
+<text x="460.0" y="417.25" text-anchor="middle" font-size="10" font-weight="400" fill="#ffffff">Porta EventPublisher para eventos de domínio</text>
+<rect x="20" y="340" width="190" height="90" rx="8" fill="#fde7d1" stroke="#fde7d1" stroke-width="1.4"/>
+<text x="115.0" y="368.25" text-anchor="middle" font-size="12" font-weight="700" fill="#7c2d12">Observabilidade</text>
+<text x="115.0" y="381.75" text-anchor="middle" font-size="9.5" font-weight="400" fill="#7c2d12">[OpenTelemetry, Prometheus, Grafana]</text>
+<text x="115.0" y="396.25" text-anchor="middle" font-size="10" font-weight="400" fill="#7c2d12">Métricas, rastros,</text>
+<text x="115.0" y="410.25" text-anchor="middle" font-size="10" font-weight="400" fill="#7c2d12">painéis e alertas</text>
+<path d="M250,530 a95.0,10 0 0,0 190,0 a95.0,10 0 0,0 -190,0 v75 a95.0,10 0 0,0 190,0 v-75" fill="#438dd5" stroke="#2f6aa8" stroke-width="1.2"/>
+<text x="345.0" y="555.75" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff">PostgreSQL</text>
+<text x="345.0" y="569.25" text-anchor="middle" font-size="9.5" font-weight="400" fill="#ffffff">[substitui o SQLite]</text>
+<text x="345.0" y="583.75" text-anchor="middle" font-size="10" font-weight="400" fill="#ffffff">Schemas por módulo,</text>
+<text x="345.0" y="597.75" text-anchor="middle" font-size="10" font-weight="400" fill="#ffffff">backup e replicação</text>
+<rect x="480" y="520" width="190" height="90" rx="8" fill="#fde7d1" stroke="#fde7d1" stroke-width="1.4"/>
+<text x="575.0" y="548.25" text-anchor="middle" font-size="12" font-weight="700" fill="#7c2d12">RabbitMQ</text>
+<text x="575.0" y="561.75" text-anchor="middle" font-size="9.5" font-weight="400" fill="#7c2d12">[Message broker]</text>
+<text x="575.0" y="576.25" text-anchor="middle" font-size="10" font-weight="400" fill="#7c2d12">Eventos: DepositoRealizado,</text>
+<text x="575.0" y="590.25" text-anchor="middle" font-size="10" font-weight="400" fill="#7c2d12">CreditoSolicitado...</text>
+<rect x="740" y="400" width="200" height="80" rx="8" fill="#fde7d1" stroke="#fde7d1" stroke-width="1.4"/>
+<text x="840.0" y="430.25" text-anchor="middle" font-size="12" font-weight="700" fill="#7c2d12">Worker de notificações</text>
+<text x="840.0" y="443.75" text-anchor="middle" font-size="9.5" font-weight="400" fill="#7c2d12">[Node.js]</text>
+<text x="840.0" y="458.25" text-anchor="middle" font-size="10" font-weight="400" fill="#7c2d12">Consome eventos e envia avisos</text>
+<rect x="740" y="540" width="200" height="75" rx="8" fill="#8a8a8a" stroke="#8a8a8a" stroke-width="1.4"/>
+<text x="840.0" y="574.75" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff">Serviço de e-mail / SMS</text>
+<text x="840.0" y="588.25" text-anchor="middle" font-size="9.5" font-weight="400" fill="#ffffff">[Sistema externo]</text>
+<line class="ln" x1="140" y1="125" x2="340" y2="183"/>
+<text class="lbl" x="225" y="152" text-anchor="middle">HTTPS</text>
+<line class="ln fut" x1="370" y1="125" x2="420" y2="183"/>
+<text class="lbl" x="405" y="155" text-anchor="middle">HTTPS</text>
+<line class="ln fut" x1="600" y1="125" x2="560" y2="183"/>
+<text class="lbl" x="600" y="155" text-anchor="middle">HTTPS</text>
+<polyline class="ln" points="140,50 140,38 735,38 735,70 768,70"/>
+<text class="lbl" x="620" y="34" text-anchor="middle">Login (OpenID Connect)</text>
+<line class="ln" x1="460" y1="260" x2="460" y2="328"/>
+<text class="lbl" x="525" y="297" text-anchor="middle">Encaminha [HTTP interno]</text>
+<line class="ln" x1="670" y1="350" x2="860" y2="137"/>
+<text class="lbl" x="800" y="250" text-anchor="middle">Busca chaves públicas</text>
+<text class="lbl" x="800" y="262" text-anchor="middle">para validar o JWT</text>
+<line class="ln" x1="250" y1="385" x2="212" y2="385"/>
+<text class="lbl" x="231" y="375" text-anchor="middle">Telemetria</text>
+<line class="ln" x1="345" y1="440" x2="345" y2="518"/>
+<text class="lbl" x="395" y="485" text-anchor="middle">Lê e grava [SQL]</text>
+<line class="ln" x1="575" y1="440" x2="575" y2="518"/>
+<text class="lbl" x="620" y="485" text-anchor="middle">Publica eventos</text>
+<line class="ln" x1="670" y1="560" x2="738" y2="450"/>
+<text class="lbl" x="705" y="520" text-anchor="middle">Consome</text>
+<line class="ln" x1="840" y1="480" x2="840" y2="538"/>
+<text class="lbl" x="880" y="512" text-anchor="middle">Envia avisos</text>
+<rect x="20" y="635" width="14" height="12" fill="#438dd5"/>
+<text x="40" y="645" font-size="10" fill="#333">Contêiner existente</text>
+<rect x="156.39999999999998" y="635" width="14" height="12" fill="#fde7d1"/>
+<text x="176.39999999999998" y="645" font-size="10" fill="#333">Nova tecnologia proposta</text>
+<rect x="320.79999999999995" y="635" width="14" height="12" fill="#fff" stroke="#64748b" stroke-dasharray="3 2"/>
+<text x="340.79999999999995" y="645" font-size="10" fill="#333">Planejado</text>
+<rect x="401.19999999999993" y="635" width="14" height="12" fill="#8a8a8a"/>
+<text x="421.19999999999993" y="645" font-size="10" fill="#333">Sistema externo</text>
+</svg>
